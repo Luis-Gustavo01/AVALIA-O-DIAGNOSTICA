@@ -1,0 +1,13 @@
+C:\Users\Olive\OneDrive\Documentos\CSharp\Questao4\bin\Debug\netcoreapp3.1\Questao4.exe
+C:\Users\Olive\OneDrive\Documentos\CSharp\Questao4\bin\Debug\netcoreapp3.1\Questao4.deps.json
+C:\Users\Olive\OneDrive\Documentos\CSharp\Questao4\bin\Debug\netcoreapp3.1\Questao4.runtimeconfig.json
+C:\Users\Olive\OneDrive\Documentos\CSharp\Questao4\bin\Debug\netcoreapp3.1\Questao4.runtimeconfig.dev.json
+C:\Users\Olive\OneDrive\Documentos\CSharp\Questao4\bin\Debug\netcoreapp3.1\Questao4.dll
+C:\Users\Olive\OneDrive\Documentos\CSharp\Questao4\bin\Debug\netcoreapp3.1\Questao4.pdb
+C:\Users\Olive\OneDrive\Documentos\CSharp\Questao4\obj\Debug\netcoreapp3.1\Questao4.csprojAssemblyReference.cache
+C:\Users\Olive\OneDrive\Documentos\CSharp\Questao4\obj\Debug\netcoreapp3.1\Questao4.AssemblyInfoInputs.cache
+C:\Users\Olive\OneDrive\Documentos\CSharp\Questao4\obj\Debug\netcoreapp3.1\Questao4.AssemblyInfo.cs
+C:\Users\Olive\OneDrive\Documentos\CSharp\Questao4\obj\Debug\netcoreapp3.1\Questao4.csproj.CoreCompileInputs.cache
+C:\Users\Olive\OneDrive\Documentos\CSharp\Questao4\obj\Debug\netcoreapp3.1\Questao4.dll
+C:\Users\Olive\OneDrive\Documentos\CSharp\Questao4\obj\Debug\netcoreapp3.1\Questao4.pdb
+C:\Users\Olive\OneDrive\Documentos\CSharp\Questao4\obj\Debug\netcoreapp3.1\Questao4.genruntimeconfig.cache
